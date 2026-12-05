@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tnalbant/tnalbant/main/assets/hero-teknik-dark.jpg">
-    <img src="https://raw.githubusercontent.com/tnalbant/tnalbant/main/assets/hero-teknik-light.jpg" width="100%" alt="Timtim — macOS and iOS apps, and small tested fixes to other people's open source">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tnalbant/tnalbant/main/assets/hero-dark.jpg">
+    <img src="https://raw.githubusercontent.com/tnalbant/tnalbant/main/assets/hero-light.jpg" width="100%" alt="Timtim — macOS and iOS apps, and small tested fixes to other people's open source">
   </picture>
 </p>
 
