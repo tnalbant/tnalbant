@@ -1,40 +1,42 @@
-### Hi, I'm Timtim
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tnalbant/tnalbant/main/assets/hero-teknik-dark.jpg">
+    <img src="https://raw.githubusercontent.com/tnalbant/tnalbant/main/assets/hero-teknik-light.jpg" width="100%" alt="Timtim — macOS and iOS apps, and small tested fixes to other people's open source">
+  </picture>
+</p>
 
-I build macOS and iOS apps, and I send small, tested fixes to other people's open source.
+### Now
 
-Currently: **[Trailwarden](https://github.com/tnalbant/trailwarden)** — a local audit trail for coding
-agents on macOS. Claude Code, Codex, Gemini CLI, opencode, Cursor, Copilot and Hermes already log what
-they do on your Mac. Trailwarden reads those logs, flags the moment an agent runs something you would
-have stopped, shows which agent touched which file, and turns a month of agent work into one page you
-can read or hand on, redacted.
+- **[Trailwarden](https://github.com/tnalbant/trailwarden)** — a local audit trail for coding agents on macOS: what they ran, which files they touched, the moment one ran something you would have stopped.
+- **Tidemark** — an app updater that only says "up to date" after a check proved it. Coming soon.
+- **Work Games** — 18 short office games for the gaps between meetings. [Free on the App Store](https://apps.apple.com/app/id6826828595).
 
-<img src="https://raw.githubusercontent.com/tnalbant/trailwarden/main/docs/screenshots/timeline-light.png" width="860" alt="Trailwarden — timeline, filters and inspector">
+### Merged pull requests
 
-Local-first on purpose: no account, no server, no telemetry. The only two network reads are the update
-check and the price list — both of a public file, both on your click.
+![merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Atnalbant%20is%3Amerged&label=merged%20pull%20requests&style=flat-square)
 
-- Swift / SwiftUI app, a CLI, and an MCP server other agents can query
-- 27 risk rules — `rm -rf`, `curl … | sh`, keychain reads, `DROP TABLE`, and more
-- Apache-2.0 · macOS 14+ · ![release](https://img.shields.io/github/v/release/tnalbant/trailwarden?style=flat-square)
+| Repository | PR | What changed |
+|---|---|---|
+| [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) ![stars](https://img.shields.io/github/stars/nesquena/hermes-webui?style=flat-square&label=%E2%98%85&color=gray) | [#8399](https://github.com/nesquena/hermes-webui/pull/8399) | a revoked share link stayed reachable — the revocation now reaches the durable token, not a cached copy |
+| [DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) ![stars](https://img.shields.io/github/stars/DenverCoder1/readme-typing-svg?style=flat-square&label=%E2%98%85&color=gray) | [#504](https://github.com/DenverCoder1/readme-typing-svg/pull/504) | typing speed scales with each line's width instead of one fixed rate |
+| [LibrePCB/LibrePCB](https://github.com/LibrePCB/LibrePCB) ![stars](https://img.shields.io/github/stars/LibrePCB/LibrePCB?style=flat-square&label=%E2%98%85&color=gray) | [#1947](https://github.com/LibrePCB/LibrePCB/pull/1947) | the automatic via net is assigned again on board pads |
+| [zzet/gortex](https://github.com/zzet/gortex) ![stars](https://img.shields.io/github/stars/zzet/gortex?style=flat-square&label=%E2%98%85&color=gray) | [#1695](https://github.com/zzet/gortex/pull/1695) | a real process is crashed at the untrack boundary, so the indexer check cannot pass on a lie |
+| [solongate/agent-security](https://github.com/solongate/agent-security) ![stars](https://img.shields.io/github/stars/solongate/agent-security?style=flat-square&label=%E2%98%85&color=gray) | [8 PRs](https://github.com/solongate/agent-security/pulls?q=is%3Apr+author%3Atnalbant+is%3Amerged) | fail closed when a policy signature cannot be trusted; reject root and home workspace roots after symlink resolution |
+| [finos/architecture-as-code](https://github.com/finos/architecture-as-code) ![stars](https://img.shields.io/github/stars/finos/architecture-as-code?style=flat-square&label=%E2%98%85&color=gray) | [3 PRs](https://github.com/finos/architecture-as-code/pulls?q=is%3Apr+author%3Atnalbant+is%3Amerged) | the saved Hub URL survives a disconnect; an empty namespace selection shows every namespace |
 
-```bash
-brew tap tnalbant/trailwarden
-brew install --cask trailwarden     # menu bar app
-brew install trailwarden-cli        # CLI + MCP server
-```
+[All merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Atnalbant+is%3Amerged)
 
-### In other people's projects
+### Patch landed in a maintainer's PR
 
-The same thread runs through my pull requests: security, guardrails, and refusing input that does not
-parse instead of accepting it quietly. Each one reproduced before it was touched.
+Two of the largest projects I contribute to do not run their full CI on pull requests from forks.
+The maintainer recreates the change in a PR of their own and keeps the author. Both of these are mine:
 
-| Pull request | What it fixes |
-|---|---|
-| [oxynote#434](https://github.com/oxynote/oxynote/pull/434) | a data source URL that does not parse is rejected instead of silently accepted |
-| [Ai-edit-studio#159](https://github.com/laaielichter/Ai-edit-studio/pull/159) | WebVTT caption files are read correctly on import |
-| [openuni#141](https://github.com/saajann/openuni/pull/141) | inverted `from`/`to` ranges are rejected on the calendar endpoint |
-
-[All merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Atnalbant+is%3Amerged) · ![merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Atnalbant%20is%3Amerged&label=merged%20pull%20requests&style=flat-square)
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** ![stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square&label=%E2%98%85&color=gray) — a slow read of a profile file could stall a
+  multi-profile gateway into a watchdog restart. Landed in [#161749](https://github.com/NousResearch/hermes-agent/pull/161749) with my commits
+  kept ([#144889](https://github.com/NousResearch/hermes-agent/pull/144889)).
+- **[PostHog/posthog](https://github.com/PostHog/posthog)** ![stars](https://img.shields.io/github/stars/PostHog/posthog?style=flat-square&label=%E2%98%85&color=gray) — a token-less CORS preflight on `/api/early_access_features` answered 401 and the
+  browser blocked the real request. Landed in [#139176](https://github.com/PostHog/posthog/pull/139176) with co-author credit
+  ([#137453](https://github.com/PostHog/posthog/pull/137453)).
 
 ### How I work
 
@@ -42,3 +44,5 @@ parse instead of accepting it quietly. Each one reproduced before it was touched
 - Every change ships with a test that fails without it.
 - Small diffs and clear messages; no unrelated cleanup.
 - Read the repository's own process before writing code.
+
+<p align="center"><sub><a href="https://www.tnalbant.com">tnalbant.com</a> · <a href="https://github.com/tnalbant">GitHub</a> · <a href="https://apps.apple.com/app/id6826828595">Work Games</a></sub></p>
