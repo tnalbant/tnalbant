@@ -20,6 +20,7 @@
 | [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) ![stars](https://img.shields.io/github/stars/nesquena/hermes-webui?style=flat-square&label=%E2%98%85&color=gray) | [#8399](https://github.com/nesquena/hermes-webui/pull/8399) | a revoked share link stayed reachable — the revocation now reaches the durable token, not a cached copy |
 | [DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) ![stars](https://img.shields.io/github/stars/DenverCoder1/readme-typing-svg?style=flat-square&label=%E2%98%85&color=gray) | [#504](https://github.com/DenverCoder1/readme-typing-svg/pull/504) | typing speed scales with each line's width instead of one fixed rate |
 | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) ![stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=flat-square&label=%E2%98%85&color=gray) | [2 PRs](https://github.com/conorbronsdon/avoid-ai-writing/pulls?q=is%3Apr+author%3Atnalbant+is%3Amerged) | whitespace edits no longer rewrite the inside of HTML blocks; the detector runs on every maintained Node release line |
+| [neomjs/neo](https://github.com/neomjs/neo) ![stars](https://img.shields.io/github/stars/neomjs/neo?style=flat-square&label=%E2%98%85&color=gray) | [2 PRs](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3Atnalbant+is%3Amerged) | a list picker announces a single match as "1 match"; in dev, reloading one open tab no longer leaves the other tabs on a dead SharedWorker |
 | [LibrePCB/LibrePCB](https://github.com/LibrePCB/LibrePCB) ![stars](https://img.shields.io/github/stars/LibrePCB/LibrePCB?style=flat-square&label=%E2%98%85&color=gray) | [#1947](https://github.com/LibrePCB/LibrePCB/pull/1947) | the automatic via net is assigned again on board pads |
 | [zzet/gortex](https://github.com/zzet/gortex) ![stars](https://img.shields.io/github/stars/zzet/gortex?style=flat-square&label=%E2%98%85&color=gray) | [#1695](https://github.com/zzet/gortex/pull/1695) | a real process is crashed at the untrack boundary, so the indexer check cannot pass on a lie |
 | [Aletheore/Aletheore](https://github.com/Aletheore/Aletheore) ![stars](https://img.shields.io/github/stars/Aletheore/Aletheore?style=flat-square&label=%E2%98%85&color=gray) | [2 PRs](https://github.com/Aletheore/Aletheore/pulls?q=is%3Apr+author%3Atnalbant+is%3Amerged) | the CLI's machine-readable output now covers dependents, tests-for and usages; a verified Goose `agents.json` recipe |
@@ -31,7 +32,7 @@
 ### Patch landed in a maintainer's PR
 
 Two of the largest projects I contribute to do not run their full CI on pull requests from forks.
-The maintainer recreates the change in a PR of their own and keeps the author. Each of these is mine:
+The maintainer, or the repository's own bot, recreates the change in a PR of their own and keeps the author. Each of these is mine:
 
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** ![stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square&label=%E2%98%85&color=gray) — a slow read of a profile file could stall a
   multi-profile gateway into a watchdog restart. Landed in [#161749](https://github.com/NousResearch/hermes-agent/pull/161749) with my commits
@@ -40,6 +41,7 @@ The maintainer recreates the change in a PR of their own and keeps the author. E
   browser blocked the real request, and JSON escapes in person and group property reads were decoded incorrectly. Landed in
   [#139176](https://github.com/PostHog/posthog/pull/139176) with co-author credit ([#137453](https://github.com/PostHog/posthog/pull/137453)) and in
   [#145947](https://github.com/PostHog/posthog/pull/145947) with my commit kept ([#142427](https://github.com/PostHog/posthog/pull/142427)).
+  Both are in production; the property-read fix shipped to dev, prod-eu and prod-us on 9 December and has not been reverted.
 
 ### How I work
 
